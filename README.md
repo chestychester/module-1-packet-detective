@@ -1,5 +1,5 @@
 # module-1-packet-detective
-earning how the cloud works... i know it's very broad
+learning how the cloud works... i know it's very broad
 ## What I saw on the Console login page
 - GET, 200, Type: document
 - Remote Address: IPv6, in Amazon CloudFront's range (2600:9000::), port 443
